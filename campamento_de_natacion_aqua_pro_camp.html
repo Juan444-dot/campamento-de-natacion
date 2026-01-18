@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaPro Swim Camp</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background: #f4f9fc; color: #1f2933; line-height: 1.6; }
+    header {
+      background: linear-gradient(135deg, #0ea5e9, #0369a1);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; max-width: 700px; margin: auto; }
+
+    nav {
+      background: #ffffff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a { text-decoration: none; color: #0369a1; font-weight: 600; }
+
+    section { padding: 70px 20px; max-width: 1100px; margin: auto; }
+    section h2 { font-size: 2.2rem; margin-bottom: 20px; color: #0369a1; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+
+    .card h3 { margin-bottom: 10px; color: #0ea5e9; }
+
+    .schedule ul { list-style: none; }
+    .schedule li { padding: 10px 0; border-bottom: 1px solid #e5e7eb; }
+
+    .price {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #0ea5e9;
+    }
+
+    .cta {
+      background: #0ea5e9;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .cta button {
+      background: white;
+      color: #0ea5e9;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AquaPro Swim Camp</h1>
+  <p>Campamento intensivo de natación para jóvenes atletas que quieren mejorar su técnica, velocidad y mentalidad competitiva.</p>
+</header>
+
+<nav>
+  <a href="#about">Sobre el Campamento</a>
+  <a href="#program">Programa</a>
+  <a href="#coaches">Entrenadores</a>
+  <a href="#pricing">Precio</a>
+  <a href="#contact">Contacto</a>
+</nav>
+
+<section id="about">
+  <h2>¿Qué es AquaPro Swim Camp?</h2>
+  <p>AquaPro es un campamento de natación diseñado para nadadores de nivel intermedio y avanzado. Durante una semana intensiva, los participantes entrenan como atletas profesionales, combinando trabajo en piscina, preparación física y educación deportiva.</p>
+</section>
+
+<section id="program">
+  <h2>Programa del Campamento</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Entrenamientos en Piscina</h3>
+      <p>Sesiones diarias enfocadas en técnica, resistencia, velocidad y virajes.</p>
+    </div>
+    <div class="card">
+      <h3>Preparación Física</h3>
+      <p>Trabajo de fuerza funcional, core y prevención de lesiones.</p>
+    </div>
+    <div class="card">
+      <h3>Charlas Educativas</h3>
+      <p>Nutrición, recuperación, mentalidad competitiva y manejo del estrés.</p>
+    </div>
+    <div class="card">
+      <h3>Análisis Técnico</h3>
+      <p>Grabación en video y corrección personalizada de la técnica.</p>
+    </div>
+  </div>
+</section>
+
+<section class="schedule">
+  <h2>Horario Diario</h2>
+  <ul>
+    <li>07:00 – 09:00 | Entrenamiento en piscina</li>
+    <li>09:30 – 10:30 | Desayuno y recuperación</li>
+    <li>11:00 – 12:30 | Preparación física</li>
+    <li>14:00 – 16:00 | Entrenamiento técnico</li>
+    <li>17:00 – 18:00 | Charla educativa</li>
+  </ul>
+</section>
+
+<section id="coaches">
+  <h2>Entrenadores</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Coach Principal</h3>
+      <p>Ex nadador competitivo con más de 10 años de experiencia entrenando atletas.</p>
+    </div>
+    <div class="card">
+      <h3>Preparador Físico</h3>
+      <p>Especialista en deportes acuáticos y prevención de lesiones.</p>
+    </div>
+    <div class="card">
+      <h3>Psicología Deportiva</h3>
+      <p>Apoyo mental para mejorar el rendimiento en competencia.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Inversión</h2>
+  <div class="card" style="text-align:center; max-width:400px; margin:auto;">
+    <p class="price">$450 USD</p>
+    <p>Incluye entrenamientos, material, análisis técnico y certificado.</p>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <h2>¿Listo para llevar tu natación al siguiente nivel?</h2>
+  <p>Inscripciones abiertas – cupos limitados</p>
+  <button>Inscribirme Ahora</button>
+</section>
+
+<footer>
+  <p>© 2026 AquaPro Swim Camp · Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
